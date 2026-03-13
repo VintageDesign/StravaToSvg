@@ -1,0 +1,9 @@
+# strava_to_svg dependencies
+#
+# The converter relies only on the Python standard library (xml.etree.ElementTree,
+# argparse, pathlib, datetime) — no third-party packages are required.
+#
+# The entries below are optional quality-of-life extras for development:
+
+# Linting / formatting (optional, dev only)
+ruff>=0.4.0
